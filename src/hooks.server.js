@@ -6,6 +6,9 @@ export async function handle({ event, resolve }) {
 	if (path === '/about-us') {
 		return Response.redirect(new URL('/about-cascade', event.url), 301);
 	}
+	if (path === '/people/arielle-lok' || path === '/team/arielle-lok') {
+		return Response.redirect(new URL('/people', event.url), 301);
+	}
 	const dqUpdates = '/erw/dq-updates';
 	if (
 		path === '/blog/data-quarry-update-summer-26' ||
