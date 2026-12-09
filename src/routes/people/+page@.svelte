@@ -4,7 +4,6 @@
 		import johnSanchez from '$lib/images/people/john-sanchez.webp';
 	import haraWang from '$lib/images/people/hara-wang.webp';
 	import vilasRao from '$lib/images/people/vilas-rao.webp';
-	import arielleLok from '$lib/images/people/arielle-lok.webp';
 	import alisonTune from '$lib/images/people/alison-tune.webp';
 	import bradRochlin from '$lib/images/people/brad-rochlin.webp';
 	import cathyLuo from '$lib/images/people/cathy-luo.webp';
@@ -128,11 +127,6 @@
 			<img src={titusLoh} alt="Titus Loh" />
 			<h1>Titus Loh</h1>
 			<span>APAC Research Lead - Cooling and Refrigerant Industry</span>
-		</a>
-		<a class="team-card" href="/people/arielle-lok">
-			<img src={arielleLok} alt="Arielle Lok" />
-			<h1>Arielle Lok</h1>
-			<span>Program Manager</span>
 		</a>
 		<a class="team-card" href="/people/richard-marinos">
 			<img src={richardMarinos} alt="Richard Marinos" />
