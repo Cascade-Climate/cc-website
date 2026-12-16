@@ -9,6 +9,38 @@
 	<div id="post-list">
 		<div class="post">
 			<h1>
+				<a href="/bedrock-initiative/CRN/blog/launch">
+					First Site Launches in Brazil for Global ERW Coordinated Research Network
+				</a>
+			</h1>
+			<p>
+				The first CRN site has launched in Mato Grosso, Brazil. Meet the team and learn what comparable evidence
+				generation means for the future of ERW.
+			</p>
+			<p class="details">
+				<span class="date">11/19/2026</span>
+				·
+				<span class="read-time">8 MIN READ</span>
+			</p>
+		</div>
+		<div class="post">
+			<h1>
+				<a href="/bedrock-initiative/CRN/blog/launch/PT">
+					Rede de Pesquisa Coordenada global sobre ERW (intemperismo acelerado de rochas) inaugura primeiro piloto no Brasil
+				</a>
+			</h1>
+			<p>
+				O primeiro local da CRN foi lançado em Mato Grosso, no Brasil. Conheça a equipe e o que a geração de
+				evidências comparáveis significa para o futuro do ERW.
+			</p>
+			<p class="details">
+				<span class="date">19/11/2026</span>
+				·
+				<span class="read-time">8 MIN READ</span>
+			</p>
+		</div>
+		<div class="post">
+			<h1>
 				<a href="/erw/dq-updates">ERW Data Quarry: Latest Updates</a>
 			</h1>
 			<p>

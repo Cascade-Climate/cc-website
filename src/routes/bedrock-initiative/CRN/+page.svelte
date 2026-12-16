@@ -46,6 +46,18 @@
 			<h2 id="highlights-h">HIGHLIGHTS</h2>
 			<article class="highlight-card">
 				<img
+					src="/images/blog/crn-brazil-hero.jpg"
+					alt="A gloved hand rests on reddish rock powder in a field sieve"
+				/>
+				<h3>First Site Launches in Brazil for Global ERW Coordinated Research Network</h3>
+				<p>
+					The first CRN site has launched in Mato Grosso, Brazil. Meet the team and learn what comparable evidence
+					generation means for the future of ERW.
+				</p>
+				<a href="/bedrock-initiative/CRN/blog/launch">Learn More</a>
+			</article>
+			<article class="highlight-card">
+				<img
 					src={eoiHighlightImg}
 					alt=""
 					aria-hidden="true"
@@ -122,6 +134,9 @@
 		display: flex;
 		flex-direction: column;
 		gap: 0.75rem;
+	}
+	.highlight-card + .highlight-card {
+		margin-top: 2rem;
 	}
 	.highlight-card img {
 		width: 100%;

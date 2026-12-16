@@ -60,6 +60,18 @@
 		<h3>SPOTLIGHT ON <a href="/our-work">OUR WORK ↗</a></h3>
 		<div class="spotlights">
 			<div class="spotlight">
+				<img
+					src="/images/blog/crn-brazil-hero.jpg"
+					alt="A gloved hand rests on reddish rock powder in a field sieve"
+				/>
+				<h2>Kicking off coordinated ERW research in Brazil</h2>
+				<p>
+					The first CRN site has launched in Mato Grosso, Brazil. Meet the team and learn what comparable
+					evidence generation means for the future of ERW.
+				</p>
+				<a href="/bedrock-initiative/CRN/blog/launch">Learn More</a>
+			</div>
+			<div class="spotlight">
 				<img src={lrmCylinders} alt="Stacked refrigerant cylinders" />
 				<h2>Introducing the LRM Cost Explorer</h2>
 				<p>Discover how our new tool estimates the operational and capital costs of recovering and responsibly managing refrigerants.</p>
@@ -100,6 +112,24 @@
 		<h3>RECENT <a href="/blog">BLOGS ↗</a></h3>
 		<div id="blog">
 	<div id="post-list">
+
+		<div class="post">
+			<h1>
+				<a href="/bedrock-initiative/CRN/blog/launch" target="_blank" style="color: var(--color-accent);">
+					First Site Launches in Brazil for Global ERW Coordinated Research Network
+				</a>
+			</h1>
+			<p>
+				The first CRN site has launched in Mato Grosso, Brazil. Meet the team and learn what comparable evidence generation means for the future of ERW.
+			</p>
+			<p class="details">
+				<span class="date">11/19/2026</span>
+				·
+				<span class="read-time">8 MIN READ</span>
+			</p>
+		</div>
+
+		<hr>
 
 		<div class="post">
 			<h1>

@@ -46,6 +46,12 @@ export async function handle({ event, resolve }) {
 			302
 		);
 	}
+	if (path.toLowerCase() === '/bedrock-initiative/crn/blog/mato-grosso-launch') {
+		return Response.redirect(new URL('/bedrock-initiative/CRN/blog/launch', event.url), 301);
+	}
+	if (path.toLowerCase() === '/bedrock-initiative/crn/blog/mato-grosso-launch/pt') {
+		return Response.redirect(new URL('/bedrock-initiative/CRN/blog/launch/PT', event.url), 301);
+	}
 	const response = await resolve(event);
 	if (dev) {
 		response.headers.set('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');
